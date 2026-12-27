@@ -589,7 +589,7 @@ export function SettingsView({
               Publication Google Play &amp; Confidentialité
             </h2>
             <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
-              Package Android : <span className="font-mono text-slate-700 dark:text-slate-200">online.barbeiroorganizado.vtcplanning</span> · Mode hors connexion activé
+              Package Android : <span className="font-mono text-slate-700 dark:text-slate-200">app.vercel.vtc_planning.twa</span> · Empreinte SHA-256 configurée
             </p>
           </div>
           <button
@@ -631,7 +631,7 @@ export function SettingsView({
         </div>
 
         <p className="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">
-          Tous les fichiers requis (manifeste Android TWA avec captures d’écran et raccourcis, <code className="font-mono">assetlinks.json</code>, politique de confidentialité et configuration <code className="font-mono">capacitor.config.ts</code>) sont prêts pour générer votre fichier <code className="font-mono">.aab</code> sans frais récurrents.
+          Le fichier <code className="font-mono">/.well-known/assetlinks.json</code> est configuré avec votre empreinte SHA-256 pour le mode plein écran sans barre d’adresse sur Android. Il ne reste qu’à redéployer sur Vercel puis importer le <code className="font-mono">.aab</code> sur la Google Play Console.
         </p>
       </section>
 

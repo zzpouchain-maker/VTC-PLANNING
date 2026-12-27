@@ -1,38 +1,27 @@
 # Guide de publication Google Play — VTC-PLANNING
 
-Votre application **VTC-PLANNING** (`online.barbeiroorganizado.vtcplanning`) est préparée pour être publiée sur le **Google Play Store** avec **0 € de frais serveur** et fonctionne 100 % hors connexion.
+Votre application **VTC-PLANNING** (`app.vercel.vtc_planning.twa`) est préparée pour être publiée sur le **Google Play Store** avec **0 € de frais serveur** et fonctionne 100 % hors connexion.
 
 ---
 
 ## Ce qui est déjà prêt dans le projet
 
-- **Identifiant d’application** : `online.barbeiroorganizado.vtcplanning`
+- **Identifiant d’application** : `app.vercel.vtc_planning.twa`
+- **Lien Digital Asset Links configuré (`public/.well-known/assetlinks.json`)** : empreinte SHA-256 `1A:F3:44:31:...` intégrée + en-têtes `vercel.json` prêts pour Vercel.
 - **Manifeste PWA complet (`vite.config.ts`)** : icônes `192×192`, `512×512`, icône adaptative `maskable`, captures d’écran (`narrow` + `wide`), raccourcis Android (`Nouvelle course`, `Calendrier`, `Prochaines courses`) et cache hors ligne de tous les visuels.
 - **Visuels Google Play prêts à importer (`public/store/`)** :
   - Icône haute résolution : `public/store/play-icon-512x512.png` (512 × 512 px)
   - Image de présentation (Feature Graphic) : `public/store/feature-graphic-1024x500.png` (1024 × 500 px)
   - Captures d’écran : `public/screenshots/mobile-1080x1920.png` et `public/screenshots/tablet-1280x720.png`
 - **Politique de confidentialité** : `public/confidentialite.html` (accessible à `/confidentialite.html`)
-- **Lien Digital Asset Links (TWA plein écran sans barre Chrome)** : `public/.well-known/assetlinks.json`
 
 ---
 
-## Méthode recommandée (gratuite, sans installer Android Studio) : TWA via PWABuilder
+## Déploiement & vérification finale
 
-1. **Compiler l’application** :
-   ```bash
-   npm run build
-   ```
-2. **Mettre en ligne le dossier `dist/` gratuitement en HTTPS** sur votre domaine `https://barbeiroorganizado.online` (ou gratuitement via Cloudflare Pages, Netlify ou Vercel).
-3. **Générer le package Google Play (`.aab`)** :
-   - Ouvrez [https://www.pwabuilder.com](https://www.pwabuilder.com)
-   - Saisissez l’URL de votre application (ex. `https://barbeiroorganizado.online`)
-   - Cliquez sur **Package for stores → Android → Generate Package**
-   - Utilisez le Package ID : `online.barbeiroorganizado.vtcplanning`
-   - Téléchargez le fichier `.zip` contenant le fichier **`app-release-bundle.aab`** et votre **`assetlinks.json`** signé.
-4. **Activer le mode plein écran sans barre d’adresse** :
-   - Remplacez `public/.well-known/assetlinks.json` par l’empreinte SHA-256 fournie par PWABuilder (ou par la Google Play Console dans *Configuration → Signature de l’application*).
-   - Redéployez le fichier sur `https://barbeiroorganizado.online/.well-known/assetlinks.json`.
+1. **Redéployez sur Vercel** (`vtc-planning.vercel.app`) pour publier `/.well-known/assetlinks.json`, `/confidentialite.html` et la dernière version.
+2. **Vérifiez dans votre navigateur** que `https://vtc-planning.vercel.app/.well-known/assetlinks.json` renvoie bien votre JSON sans erreur 404.
+3. **Importez votre `.aab` sur la Google Play Console** avec les visuels `public/store/` et `public/screenshots/`, puis renseignez l’URL des règles de confidentialité (`https://vtc-planning.vercel.app/confidentialite.html`). *(Note : si Google Play Console re-signe l'app avec Play App Signing, ajoutez simplement aussi l'empreinte SHA-256 de Play App Signing dans `sha256_cert_fingerprints`.)*
 
 ---
 

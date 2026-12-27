@@ -3,9 +3,9 @@
     "relation": ["delegate_permission/common.handle_all_urls"],
     "target": {
       "namespace": "android_app",
-      "package_name": "online.barbeiroorganizado.vtcplanning",
+      "package_name": "app.vercel.vtc_planning.twa",
       "sha256_cert_fingerprints": [
-        "REMPLACER_PAR_EMPREINTE_SHA256_GOOGLE_PLAY_OU_BUBBLEWRAP"
+        "1A:F3:44:31:94:36:4F:E6:2B:91:02:2D:99:74:55:B6:3F:DE:F4:B4:71:81:1E:03:CE:01:E1:C4:E0:AA:CC:2E"
       ]
     }
   }
