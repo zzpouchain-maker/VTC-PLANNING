@@ -1,0 +1,6 @@
+{
+  "name": "VTC-PLANNING",
+  "description": "Application autonome pour chauffeurs VTC : organisez vos journées, réservations, clients, disponibilités et rappels localement sans abonnement.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

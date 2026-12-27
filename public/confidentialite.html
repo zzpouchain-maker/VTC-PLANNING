@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Politique de confidentialité — VTC-PLANNING</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+      }
+      body {
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        line-height: 1.65;
+        max-width: 760px;
+        margin: 0 auto;
+        padding: 32px 20px 64px;
+        color: #0f172a;
+        background: #f8fafc;
+      }
+      @media (prefers-color-scheme: dark) {
+        body {
+          color: #f1f5f9;
+          background: #070f1f;
+        }
+        .card {
+          background: #0e1a30 !important;
+          border-color: #1e293b !important;
+        }
+        a {
+          color: #38bdf8;
+        }
+      }
+      .header {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        margin-bottom: 24px;
+      }
+      .header img {
+        width: 52px;
+        height: 52px;
+        border-radius: 12px;
+      }
+      h1 {
+        font-size: 1.6rem;
+        margin: 0;
+      }
+      h2 {
+        font-size: 1.1rem;
+        margin-top: 24px;
+      }
+      .card {
+        background: #ffffff;
+        border: 1px solid #e2e8f0;
+        border-radius: 14px;
+        padding: 24px;
+      }
+      .muted {
+        font-size: 0.88rem;
+        color: #64748b;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="header">
+      <img src="/pwa-192x192.png" alt="Logo VTC-PLANNING" />
+      <div>
+        <h1>Politique de confidentialité — VTC-PLANNING</h1>
+        <p class="muted">Éditeur : barbeiroorganizado.online · Dernière mise à jour : décembre 2026</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>1. Stockage 100 % local et aucune collecte de données</h2>
+      <p>
+        <strong>VTC-PLANNING</strong> est une application autonome conçue pour fonctionner directement sur votre appareil.
+        Toutes vos informations (réservations, fiches clients, numéros de téléphone, adresses, notes, tarifs, disponibilités et profil chauffeur)
+        sont enregistrées exclusivement dans le stockage local de votre appareil (<code>localStorage</code> / cache hors connexion).
+      </p>
+      <p>
+        Aucune donnée personnelle n’est transmise, vendue, analysée ou stockée sur un serveur tiers. L’application ne contient aucune publicité ni traceur analytique.
+      </p>
+
+      <h2>2. Autorisations demandées</h2>
+      <ul>
+        <li><strong>Notifications (optionnel)</strong> : utilisées uniquement pour vous alerter avant le début d’une course planifiée lorsque vous activez les rappels.</li>
+        <li><strong>Appels / SMS / Itinéraires</strong> : déclenchent uniquement les applications natives de votre téléphone lorsque vous cliquez volontairement sur « Appeler », « SMS » ou « Itinéraire Maps ».</li>
+        <li><strong>Stockage / Téléchargements</strong> : utilisé uniquement lorsque vous exportez un planning en PDF, un fichier calendrier (.ICS), un tableau (.CSV) ou une sauvegarde (.JSON).</li>
+      </ul>
+
+      <h2>3. Synchronisation avec des agendas externes</h2>
+      <p>
+        Lorsque vous exportez une course vers Google Agenda, Outlook ou Apple Calendrier via un fichier <code>.ICS</code> ou un lien de création d’événement,
+        vous choisissez manuellement d’ajouter cet événement dans votre propre compte d’agenda. VTC-PLANNING n’accède jamais en lecture à vos agendas personnels.
+      </p>
+
+      <h2>4. Maîtrise et suppression de vos données</h2>
+      <p>
+        Vous gardez le contrôle total de vos données à tout moment : vous pouvez exporter l’intégralité de votre base en fichier JSON ou tout effacer définitivement depuis
+        <strong>Paramètres → Base de données locale &amp; sauvegardes → Tout effacer</strong>, ou en désinstallant l’application.
+      </p>
+
+      <h2>5. Contact</h2>
+      <p>
+        Pour toute question relative à la confidentialité : <a href="https://barbeiroorganizado.online">barbeiroorganizado.online</a>.
+      </p>
+    </div>
+  </body>
+</html>
